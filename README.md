@@ -10,7 +10,8 @@
 - (The second run, the existing record with matching Id will be updated)
 
 3. To test schema resilience
-- Comment the code in line 12 and uncomment the code in Program.cs line 14.Then run `dotnet run` again on the powershell.
+- Comment the code in line 12 and uncomment the code in Program.cs line 14.
+- Then run `dotnet run` again on the powershell.
 (It confirm the app completes without throwing errors when keys are missing or extra keys are added.)
 
 4. Run Part 2 SQL Query:
